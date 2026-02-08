@@ -1,0 +1,19 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #eeeeee;
+    color: black;
+}
+
+/* Hide checkbox */
+#mode {
+    display: none;
+}
+
+/* Dark mode */
+#mode:checked + .page {
+    background-color: #222222;
+    color: white;
+}
+
+
